@@ -173,7 +173,7 @@ This spins up:
 | **Engineer 1** | **AI / Multi-Agent Lead** | Multi-Agent Mesh, 5 Specialized Agents, Orchestrator, Incident Engine, Risk Scoring, RAG Retrieval Layer |
 | **Engineer 2** | **IoT / Backend Lead** | FastAPI Architecture, WebSocket Bus, Physical Sensor/Actuator Simulation, Command Engine & Verification |
 | **Engineer 3** | **3D / Digital Twin Lead** | Three.js / React Three Fiber Scene, Machine/Worker Meshes, Dynamic Risk Overlays, Object Inspector |
-| **Engineer 4** | **Frontend / UX Lead** | 3-Column Command Center Layout, 9 Navigation Sections, Real-time Metrics Bar, Human-in-the-Loop Dialogs |
+| **Engineer 4** | **Frontend / UX Lead** | 3-Column Command Center Layout, 9 Navigation Sections, Real-time Metrics Bar , Human-in-the-Loop Dialogs |
 
 ---
 
